@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.idle-progression",
   "version": "0.1.1",
-  "displayName": "Deucarian Idle Progression",
+  "displayName": "KernKit Idle Progression",
   "description": "Pure C# idle/offline progression elapsed-time, capped catch-up, cycle rewards, and Progression reward-bundle calculation.",
   "unity": "6000.3",
   "author": {
